@@ -31,3 +31,18 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Secrets and sensitive files ###
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+application-*.properties
+application-*.yml
+application-*.yaml
+!application.properties
+!application.yml
+secrets/
