@@ -4,6 +4,8 @@ This repository contains implementations of various design patterns in Java. Des
 
 ## Implemented Patterns
 - Observer Pattern ✅
+- Singleton Pattern ✅
+- Strategy Pattern ✅
 
 ## Design Patterns Overview
 
