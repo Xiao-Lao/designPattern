@@ -6,7 +6,7 @@ package com.xixi.designpattern.singleton;
  * 这是单例模式的延迟加载实现，使用双重检查锁定（Double-Checked Locking）
  * 确保线程安全的同时提供延迟初始化能力。
  */
-public class LazySingleton {
+public class LazySingleton implements Singleton {
     // 1. 私有静态实例，使用volatile关键字确保多线程可见性
     private static volatile LazySingleton instance;
     
@@ -30,6 +30,7 @@ public class LazySingleton {
         return instance;
     }
     
+    @Override
     public void doSomething() {
         System.out.println("com.xixi.designpattern.singleton.LazySingleton 执行业务逻辑");
     }

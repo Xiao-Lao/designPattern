@@ -6,7 +6,7 @@ package com.xixi.designpattern.singleton;
  * 这是单例模式的最简单实现，使用了饿汉式（Eager Initialization）方式。
  * 类加载时就创建实例，线程安全，但不能延迟加载。
  */
-public class BasicSingleton {
+public class BasicSingleton implements Singleton {
     // 1. 私有静态实例，在类加载时就创建
     private static final BasicSingleton INSTANCE = new BasicSingleton();
     
@@ -20,7 +20,7 @@ public class BasicSingleton {
         return INSTANCE;
     }
     
-    // 类的业务方法
+    @Override
     public void doSomething() {
         System.out.println("com.xixi.designpattern.singleton.BasicSingleton 执行业务逻辑");
     }
